@@ -580,5 +580,24 @@
 
             }
         );
+// دالة فتح النافذة للصورة
+function openModal(element) {
+    var modal = document.getElementById("imageModal");
+    var modalImg = document.getElementById("expandedImg");
+    modal.style.display = "block";
+    modalImg.src = element.src;
+}
 
+// دالة إغلاق النافذة
+function closeModal() {
+    var modal = document.getElementById("imageModal");
+    modal.style.display = "none";
+}
+
+// إغلاق النافذة بزر Esc من لوحة المفاتيح
+document.addEventListener('keydown', function(event) {
+    if (event.key === "Escape") {
+        closeModal();
+    }
+});
 
